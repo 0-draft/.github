@@ -3,13 +3,9 @@
   <img alt="logo" src="https://raw.githubusercontent.com/0-draft/.github/main/images/logo-2.png">
 </picture>
 
-<h3 align="center">Raw outputs, researches, and unpolished tools.</h3>
+### Raw outputs, researches, and unpolished tools
 
-<p align="center">
-  Everything here is v0. Experimental code, technical deep-dives, and core logic.
-</p>
-
-[![Every public 0-draft project on one desk. Break the seal and walk in at 0-draft.github.io](https://raw.githubusercontent.com/0-draft/.github/main/images/desk.png)](https://0-draft.github.io/)
+Everything here is v0. Experimental code, technical deep-dives, and core logic.
 
 # [0-draft.github.io](https://0-draft.github.io/)
 
