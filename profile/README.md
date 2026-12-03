@@ -9,4 +9,4 @@ Everything here is v0. Experimental code, technical deep-dives, and core logic.
 
 # [0-draft.github.io](https://0-draft.github.io/)
 
-Every public project on one desk. Break a seal and the live site opens right there.
+Every public project in one index, each with its own seal. The big seal at the top is set in the projects' names.
